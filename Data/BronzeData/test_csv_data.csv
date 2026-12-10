@@ -1,0 +1,21 @@
+emp_id,emp_name,joining_date,dept_id,manager_id,salary,job_title,email,location,employment_status
+1001,Avery Morgan,2020-03-16,10,,125000,Chief Executive Officer,avery.morgan@example.com,New York,Active
+1002,Jordan Patel,2020-06-08,20,1001,108000,Engineering Director,jordan.patel@example.com,Seattle,Active
+1003,Casey Nguyen,2020-08-24,30,1001,102000,Sales Director,casey.nguyen@example.com,Chicago,Active
+1004,Riley Brooks,2021-01-11,40,1001,98000,Finance Director,riley.brooks@example.com,Boston,Active
+1005,Taylor Kim,2021-04-05,50,1001,95000,People Director,taylor.kim@example.com,New York,Active
+1006,Quinn Rivera,2021-05-17,20,1002,88000,Senior Software Engineer,quinn.rivera@example.com,Seattle,Active
+1007,Rowan Ellis,2021-07-12,20,1002,82000,Software Engineer,rowan.ellis@example.com,Austin,Active
+1008,Jamie Chen,2021-09-20,20,1002,79000,Data Engineer,jamie.chen@example.com,Seattle,Active
+1009,Alex Harper,2022-02-14,30,1003,76000,Account Manager,alex.harper@example.com,Chicago,Active
+1010,Drew Thompson,2022-03-28,30,1003,72000,Sales Representative,drew.thompson@example.com,Denver,Active
+1011,Emery Wilson,2022-06-06,40,1004,74000,Financial Analyst,emery.wilson@example.com,Boston,Active
+1012,Reese Park,2022-08-15,40,1004,69000,Accounts Specialist,reese.park@example.com,New York,Active
+1013,Blake Foster,2022-10-03,50,1005,68000,Recruiter,blake.foster@example.com,Chicago,Active
+1014,Skyler Adams,2023-01-09,50,1005,64000,People Operations Specialist,skyler.adams@example.com,Seattle,Active
+1015,Finley Scott,2023-04-17,20,1006,71000,Software Engineer,finley.scott@example.com,Austin,Active
+1016,Arden Murphy,2023-07-24,30,1009,62000,Sales Representative,arden.murphy@example.com,Denver,Active
+1017,Micah Bell,2023-11-06,40,1011,59000,Junior Financial Analyst,micah.bell@example.com,Boston,Active
+1018,Sage Cooper,2024-02-12,20,1008,67000,Data Analyst,sage.cooper@example.com,Seattle,Active
+1019,Noel Bennett,2024-05-20,50,1013,56000,Recruiting Coordinator,noel.bennett@example.com,New York,Active
+1020,Robin Hayes,2024-09-09,30,1010,60000,Sales Operations Analyst,robin.hayes@example.com,Chicago,Active

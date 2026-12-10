@@ -1,0 +1,35 @@
+# Core local environment (Python 3.13; PySpark also requires Java 17+)
+pyspark==4.1.2
+delta-spark==4.4.1
+ipykernel
+jupyterlab
+boto3
+pandas
+numpy
+ipython-sql
+duckdb
+databricks-sql-connector
+psycopg2-binary
+requests
+
+# Optional GenAI / Databricks examples.
+# These are commented because the Databricks workshop files use different,
+# version-pinned combinations. Enable only the packages needed by your examples.
+# python-dotenv
+# langchain
+# langchain-google-genai
+# langgraph
+# langgraph-checkpoint-postgres
+# databricks-langchain
+# databricks-sdk
+# databricks-connect
+# databricks-vectorsearch
+# mlflow
+# pydantic
+# datasets
+# flashrank
+# llama-index
+# transformers
+# torch
+# unstructured[pdf,docx]
+# dbacademy
